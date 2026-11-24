@@ -117,18 +117,14 @@ public class Test {
         //tìm sách giáo khoa theo nhà xuất bản x
         System.out.print("Nhap ten nha xuat ban: ");
         String X = sc.nextLine();
-
         boolean timThay = false;
-
         System.out.println("Sach giao khoa cua nha xuat ban " + X);
-
         for (SACH sach : danhsachSach) {
             if (sach instanceof SachGiaoKhoa && sach.nhaXuatBan.equalsIgnoreCase(X)) {
                 sach.hienThiThongTin();
                 timThay = true;
             }
         }
-
         if (!timThay) {
             System.out.println("Khong tim thay sach giao khoa cua nha xuat ban " + X);
         }
