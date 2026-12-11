@@ -1,4 +1,4 @@
-public class SACH {
+public abstract class SACH implements IThanhtien {
     protected String maSach;
     protected String tenSach;
     protected int soLuong;
@@ -20,11 +20,9 @@ public class SACH {
         this.thangNhap = thangNhap;
         this.namNhap = namNhap;
     }
-
-    public double  thanhTien() {
-        return 0;
-    }
     
+    public abstract double tinhThanhtien();
+
     public void hienThiThongTin() {
         System.out.println("Mã sách: " + maSach);
         System.out.println("Tên sách: " + tenSach);

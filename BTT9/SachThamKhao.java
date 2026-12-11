@@ -7,7 +7,7 @@ public class SachThamKhao extends SACH {
     }
 
     @Override
-    public double thanhTien(){
+    public double tinhThanhtien(){
         return soLuong * donGia + Thue;
     }
 
@@ -15,6 +15,6 @@ public class SachThamKhao extends SACH {
     public void hienThiThongTin(){
         super.hienThiThongTin();
         System.out.println("Thuế: " + Thue);
-        System.out.println("Thành tiền" + thanhTien());
+        System.out.println("Thành tiền: " + tinhThanhtien());
     }
 }
